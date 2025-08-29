@@ -1,0 +1,20 @@
+[
+    {
+        "title": "grocerey items",
+        "description": "milk, cheese, bread, egg",
+        "category": "personal",
+        "completed": true
+    },
+    {
+        "title": "registration",
+        "description": "sih, codevita",
+        "category": "academic",
+        "completed": true
+    },
+    {
+        "title": "finish course",
+        "description": "mongodb",
+        "category": "urgent",
+        "completed": false
+    }
+]
